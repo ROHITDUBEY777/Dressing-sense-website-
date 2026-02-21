@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Stylist",
+  "description": "Upload an item and get AI-powered outfit recommendations with flat-lay visualizations.",
+  "requestFramePermissions": []
+}
